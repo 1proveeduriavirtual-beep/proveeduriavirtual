@@ -1,0 +1,24 @@
+IA: 86 páginas para leer, de a 4 por pedido.
+IA (gemini-flash-lite-latest): diarco-01-1.png, diarco-02-1.png, makro-01-1.png, makro-01-2.png -> 20 productos
+IA (gemini-flash-lite-latest): makro-01-3.png, makro-01-4.png, makro-01-5.png, makro-01-6.png -> 13 productos
+IA (gemini-flash-lite-latest): makro-01-7.png, makro-02-1.png, makro-02-2.png, makro-02-3.png -> 16 productos
+IA (gemini-flash-lite-latest): makro-03-01.png, makro-03-02.png, makro-03-03.png, makro-03-04.png -> 42 productos
+IA (gemini-flash-lite-latest): makro-03-05.png, makro-03-06.png, makro-03-07.png, makro-03-08.png -> 32 productos
+IA (gemini-flash-lite-latest): makro-03-09.png, makro-03-10.png, makro-03-11.png, makro-03-12.png -> 22 productos
+IA (gemini-flash-lite-latest): makro-03-13.png, makro-03-14.png, makro-03-15.png, makro-04-01.png -> 26 productos
+IA (gemini-flash-lite-latest): makro-04-02.png, makro-04-03.png, makro-04-04.png, makro-04-05.png -> 27 productos
+IA (gemini-flash-lite-latest): makro-04-06.png, makro-04-07.png, makro-04-08.png, makro-04-09.png -> 42 productos
+IA (gemini-flash-lite-latest): makro-04-10.png, makro-05-1.png, makro-05-2.png, makro-05-3.png -> 35 productos
+IA (gemini-flash-lite-latest): makro-05-4.png, makro-05-5.png, makro-05-6.png, makro-06-1.png -> 22 productos
+IA (gemini-flash-lite-latest): makro-06-2.png, makro-06-3.png, makro-06-4.png, makro-06-5.png -> 30 productos
+IA (gemini-flash-lite-latest): vital-01-1.png, vital-01-2.png, vital-01-3.png, vital-02-01.png -> 62 productos
+IA (gemini-flash-lite-latest): vital-02-02.png, vital-02-03.png, vital-02-04.png, vital-02-05.png -> 50 productos
+IA (gemini-flash-lite-latest): vital-02-06.png, vital-02-07.png, vital-02-08.png, vital-02-09.png -> 40 productos
+IA (gemini-flash-lite-latest): vital-02-10.png, vital-02-11.png, vital-02-12.png, vital-02-13.png -> 46 productos
+IA (gemini-flash-lite-latest): vital-02-14.png, vital-02-15.png, vital-02-16.png, vital-02-17.png -> 49 productos
+IA (gemini-flash-lite-latest): vital-02-18.png, vital-02-19.png, vital-03-1.png, vital-03-2.png -> 28 productos
+IA (gemini-flash-lite-latest): vital-03-3.png, vital-03-4.png, vital-04-1.png, vital-04-2.png -> 18 productos
+IA (gemini-flash-lite-latest): vital-04-3.png, vital-04-4.png, vital-04-5.png, vital-04-6.png -> 29 productos
+IA (gemini-flash-lite-latest): vital-04-7.png, vital-04-8.png, vital-04-9.png, vital-05-1.png -> 19 productos
+IA (gemini-flash-lite-latest): vital-05-2.png, vital-05-3.png -> 24 productos
+IA: leyó 86 páginas, 686 productos.
