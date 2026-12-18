@@ -1,0 +1,104 @@
+[
+ {
+  "tienda": "diarco",
+  "archivo": "ofertas/raw/diarco/01.pdf",
+  "url": "https://www.diarco.com.ar/wp-content/uploads/2026/11/GBA-14.18-18.12.pdf",
+  "bytes": 14203414
+ },
+ {
+  "tienda": "diarco",
+  "archivo": "ofertas/raw/diarco/02.pdf",
+  "url": "https://www.diarco.com.ar/wp-content/uploads/2026/12/DIARCO-CLUB-GBA-14.12-18.12.pdf",
+  "bytes": 631254
+ },
+ {
+  "tienda": "diarco",
+  "archivo": "ofertas/raw/diarco/03.pdf",
+  "url": "https://www.diarco.com.ar/wp-content/uploads/2026/12/FLYER-16.12-a-20.12-GBA-2.pdf",
+  "bytes": 335402
+ },
+ {
+  "tienda": "diarco",
+  "archivo": "ofertas/raw/diarco/04.pdf",
+  "url": "https://www.diarco.com.ar/wp-content/uploads/2026/11/SWIFT-MY-DEL-14.12-AL-18.12-1.pdf",
+  "bytes": 962480
+ },
+ {
+  "tienda": "diarco",
+  "archivo": "ofertas/raw/diarco/05.pdf",
+  "url": "https://www.diarco.com.ar/wp-content/uploads/2026/12/ESPECIAL-SED-METAL_GBA-14.12-18.12.pdf",
+  "bytes": 4508172
+ },
+ {
+  "tienda": "diarco",
+  "archivo": "ofertas/raw/diarco/06.pdf",
+  "url": "https://www.diarco.com.ar/wp-content/uploads/2026/10/Cajas-Navidad-2026.pdf",
+  "bytes": 4692457
+ },
+ {
+  "tienda": "makro",
+  "archivo": "ofertas/raw/makro/01.pdf",
+  "url": "https://makro-com-ar.b-cdn.net/wp-content/uploads/Flyer-MG-DIC-3.pdf",
+  "bytes": 2606459
+ },
+ {
+  "tienda": "makro",
+  "archivo": "ofertas/raw/makro/02.pdf",
+  "url": "https://makro-com-ar.b-cdn.net/wp-content/uploads/Flyer-ATF-DIC-3.pdf",
+  "bytes": 1746543
+ },
+ {
+  "tienda": "makro",
+  "archivo": "ofertas/raw/makro/03.pdf",
+  "url": "https://makro-com-ar.b-cdn.net/wp-content/uploads/Flyer-MM-DIC-3.pdf",
+  "bytes": 6124089
+ },
+ {
+  "tienda": "makro",
+  "archivo": "ofertas/raw/makro/04.pdf",
+  "url": "https://makro-com-ar.b-cdn.net/wp-content/uploads/Flyer-GT-DIC-3-1.pdf",
+  "bytes": 1780477
+ },
+ {
+  "tienda": "makro",
+  "archivo": "ofertas/raw/makro/05.pdf",
+  "url": "https://makro-com-ar.b-cdn.net/wp-content/uploads/Flyer-FIESTAS-DIC-3.pdf",
+  "bytes": 932150
+ },
+ {
+  "tienda": "vital",
+  "archivo": "ofertas/raw/vital/01.pdf",
+  "url": "https://www.vital.com.ar/wp-content/uploads/folletos/2026/12/120193.pdf",
+  "bytes": 2182798
+ },
+ {
+  "tienda": "vital",
+  "archivo": "ofertas/raw/vital/02.pdf",
+  "url": "https://www.vital.com.ar/wp-content/uploads/folletos/2026/12/120222.pdf",
+  "bytes": 5224906
+ },
+ {
+  "tienda": "vital",
+  "archivo": "ofertas/raw/vital/03.pdf",
+  "url": "https://www.vital.com.ar/wp-content/uploads/folletos/2026/12/119834.pdf",
+  "bytes": 19955429
+ },
+ {
+  "tienda": "vital",
+  "archivo": "ofertas/raw/vital/04.pdf",
+  "url": "https://www.vital.com.ar/wp-content/uploads/folletos/2026/12/119835.pdf",
+  "bytes": 2523008
+ },
+ {
+  "tienda": "vital",
+  "archivo": "ofertas/raw/vital/05.pdf",
+  "url": "https://www.vital.com.ar/wp-content/uploads/folletos/2026/12/119836.pdf",
+  "bytes": 6073941
+ },
+ {
+  "tienda": "vital",
+  "archivo": "ofertas/raw/vital/06.pdf",
+  "url": "https://www.vital.com.ar/wp-content/uploads/folletos/2026/12/119837.pdf",
+  "bytes": 2325187
+ }
+]
