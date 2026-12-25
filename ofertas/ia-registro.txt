@@ -1,0 +1,15 @@
+IA: 49 páginas para leer, de a 4 por pedido.
+IA (gemini-flash-lite-latest): diarco-01-1.png, diarco-02-1.png, diarco-03-1.png, diarco-03-2.png -> 47 productos
+IA (gemini-flash-lite-latest): diarco-04-1.png, diarco-05-1.png, vital-01-1.png, vital-01-2.png -> 38 productos
+IA (gemini-flash-lite-latest): vital-01-3.png, vital-02-1.png, vital-02-2.png, vital-02-3.png -> 21 productos
+IA (gemini-flash-lite-latest): vital-02-4.png, vital-02-5.png, vital-02-6.png, vital-03-01.png -> 32 productos
+IA (gemini-flash-lite-latest): vital-03-02.png, vital-03-03.png, vital-03-04.png, vital-03-05.png -> 54 productos
+IA (gemini-flash-lite-latest): vital-03-06.png, vital-03-07.png, vital-03-08.png, vital-03-09.png -> 40 productos
+IA (gemini-flash-lite-latest): vital-03-10.png, vital-03-11.png, vital-03-12.png, vital-03-13.png -> 47 productos
+IA (gemini-flash-lite-latest): vital-03-14.png, vital-03-15.png, vital-03-16.png, vital-03-17.png -> 48 productos
+IA (gemini-flash-lite-latest): vital-03-18.png, vital-03-19.png, vital-04-1.png, vital-05-01.png -> 28 productos
+IA (gemini-flash-lite-latest): vital-05-02.png, vital-05-03.png, vital-05-04.png, vital-05-05.png -> 27 productos
+IA (gemini-flash-lite-latest): vital-05-06.png, vital-05-07.png, vital-05-08.png, vital-05-09.png -> 31 productos
+IA (gemini-flash-lite-latest): vital-05-10.png, vital-05-11.png, vital-06-1.png, vital-06-2.png -> 20 productos
+IA (gemini-flash-lite-latest): vital-06-3.png -> 14 productos
+IA: leyó 49 páginas, 441 productos.
