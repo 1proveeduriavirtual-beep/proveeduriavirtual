@@ -1,0 +1,31 @@
+diarco https://www.diarco.com.ar/ofertas/?e-filter-9a897e7-sucursal=mercado-central&tipo-sucursal=mayorista no se pudo abrir: page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.diarco.com.ar/ofertas/?e-filter-9a897e7-sucursal=mercado-central&tipo-sucursal=mayorista", waiting until "networkidle"
+
+diarco https://www.diarco.com.ar/ofertas/ no se pudo abrir: page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.diarco.com.ar/ofertas/", waiting until "networkidle"
+
+diarco no encontré folletos, reintento
+diarco https://www.diarco.com.ar/ofertas/?e-filter-9a897e7-sucursal=mercado-central&tipo-sucursal=mayorista no se pudo abrir: page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.diarco.com.ar/ofertas/?e-filter-9a897e7-sucursal=mercado-central&tipo-sucursal=mayorista
+Call log:
+  - navigating to "https://www.diarco.com.ar/ofertas/?e-filter-9a897e7-sucursal=mercado-central&tipo-sucursal=mayorista", waiting until "networkidle"
+
+diarco https://www.diarco.com.ar/ofertas/ no se pudo abrir: page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.diarco.com.ar/ofertas/", waiting until "networkidle"
+
+diarco ⚠ no se encontraron folletos
+makro bajado ofertas/raw/makro/01.pdf https://makro-com-ar.b-cdn.net/wp-content/uploads/Flyer-MG-DIC-5.pdf
+makro bajado ofertas/raw/makro/02.pdf https://makro-com-ar.b-cdn.net/wp-content/uploads/Flyer-BENAVIDEZ-DIC-5.pdf
+makro bajado ofertas/raw/makro/03.pdf https://makro-com-ar.b-cdn.net/wp-content/uploads/Flyer-MM-DIC-5.pdf
+makro bajado ofertas/raw/makro/04.pdf https://makro-com-ar.b-cdn.net/wp-content/uploads/Flyer-GT-DIC-4.pdf
+makro bajado ofertas/raw/makro/05.pdf https://makro-com-ar.b-cdn.net/wp-content/uploads/Flyer-FIESTAS-DIC-5.pdf
+vital bajado ofertas/raw/vital/01.pdf https://www.vital.com.ar/wp-content/uploads/folletos/2026/12/120820.pdf
+vital bajado ofertas/raw/vital/02.pdf https://www.vital.com.ar/wp-content/uploads/folletos/2026/12/120546.pdf
+vital bajado ofertas/raw/vital/03.pdf https://www.vital.com.ar/wp-content/uploads/folletos/2026/12/120769.pdf
+vital bajado ofertas/raw/vital/04.pdf https://www.vital.com.ar/wp-content/uploads/folletos/2026/12/120710.pdf
+vital bajado ofertas/raw/vital/05.pdf https://www.vital.com.ar/wp-content/uploads/folletos/2026/12/120543.pdf
+vital bajado ofertas/raw/vital/06.pdf https://www.vital.com.ar/wp-content/uploads/folletos/2026/12/120544.pdf
+yaguar no encontré folletos, reintento
+yaguar ⚠ no se encontraron folletos

@@ -1,0 +1,3341 @@
+[
+ {
+  "tienda": "Makro",
+  "texto": "Nalga x kg",
+  "precio": 16900,
+  "pagina": "makro-01-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Bondiola Congelada x kg",
+  "precio": 6899,
+  "pagina": "makro-01-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Cerveza Brahma x 473 ml",
+  "precio": 1599,
+  "pagina": "makro-01-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Gaseosa Linea Coca Cola Variedad Btx 2.25 l",
+  "precio": 4249,
+  "pagina": "makro-01-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Aceite De Girasol Natura x 1.5 lt",
+  "precio": 5299,
+  "pagina": "makro-01-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Yerba Suave Playadito x 500 gr",
+  "precio": 2049,
+  "pagina": "makro-01-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Shampoo/Acondicionador Plusbelle Variedad x 970 ml",
+  "precio": 3599,
+  "pagina": "makro-01-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Rollo Cocina Aro 3 u x 60 Paños",
+  "precio": 1599,
+  "pagina": "makro-01-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Medallon De Carne M&K Cj x 12 un",
+  "precio": 8499,
+  "pagina": "makro-01-4",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Queso Cremoso Saint Pauli x 100 gr",
+  "precio": 800,
+  "pagina": "makro-01-4",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Salchicha M&K 6 un x 190 gr",
+  "precio": 999,
+  "pagina": "makro-01-4",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Crema Dental Colgate Triple Beneficio x 180 gr",
+  "precio": 4699,
+  "pagina": "makro-01-4",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Jabon De Tocador Lux Variedad 3 x 125 gr",
+  "precio": 2899,
+  "pagina": "makro-01-4",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Limpiador Piso Procenex Variedad Bdl x 5 lt",
+  "precio": 7499,
+  "pagina": "makro-01-4",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Jabón Líquido Para Diluir Skip Variedad x 500 ml",
+  "precio": 7899,
+  "pagina": "makro-01-4",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Mata Mosquitos Raid Aerosol x 360 ml",
+  "precio": 5499,
+  "pagina": "makro-01-4",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Carpa Alpine Dome 4 P Automatic",
+  "precio": 194999,
+  "pagina": "makro-01-6",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Ventilador Liliana Pie Aspas 20 Comando",
+  "precio": 111999,
+  "pagina": "makro-01-6",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Ventilador Liliana 2En1 27\"",
+  "precio": 209799,
+  "pagina": "makro-01-6",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Bolso Termico Arohome 46X32X36",
+  "precio": 37999,
+  "pagina": "makro-01-6",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Nalga X KG",
+  "precio": 16900,
+  "pagina": "makro-02-1",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Bondiola Congelada X KG",
+  "precio": 6899,
+  "pagina": "makro-02-1",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Cerveza Brahma x 473 Ml",
+  "precio": 1599,
+  "pagina": "makro-02-1",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Gaseosa Linea Coca Cola Variedad Btx 2.25L",
+  "precio": 4249,
+  "pagina": "makro-02-1",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Aceite De Girasol Natura x 1.5lt",
+  "precio": 5299,
+  "pagina": "makro-02-1",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Yerba Suave Playadito x 500 Gr",
+  "precio": 2049,
+  "pagina": "makro-02-1",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Shampoo/Acondicionador Plusbelle Variedad x 970 Ml",
+  "precio": 3599,
+  "pagina": "makro-02-1",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Rollo Cocina Aro 3U x 60 Paños",
+  "precio": 1599,
+  "pagina": "makro-02-1",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Medallón de Carne M&K Cj x 12Un x kg: $10.264",
+  "precio": 8499,
+  "pagina": "makro-02-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Queso Cremoso Saint Pauli x 100Gr",
+  "precio": 800,
+  "pagina": "makro-02-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Salchicha M&K 6 Un x 190 Gr",
+  "precio": 999,
+  "pagina": "makro-02-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Crema Dental Colgate Triple Beneficio x 180Gr",
+  "precio": 4699,
+  "pagina": "makro-02-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Jabón De Tocador Lux Variedad 3 x 125Gr",
+  "precio": 2899,
+  "pagina": "makro-02-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Limpiador Piso Procenex Variedad Bdl X5lt",
+  "precio": 7499,
+  "pagina": "makro-02-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Jabón Líquido Para Diluir Skip Variedad X500Ml",
+  "precio": 7899,
+  "pagina": "makro-02-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Mata Mosquitos Raid Aerosol x 360Ml",
+  "precio": 5499,
+  "pagina": "makro-02-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Carpa Alpine Dome 4 P Automatic",
+  "precio": 194999,
+  "pagina": "makro-02-4",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Ventilador Liliana Pie Aspas 20 Comando",
+  "precio": 111999,
+  "pagina": "makro-02-4",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Ventilador Liliana 2En1 27\"",
+  "precio": 209799,
+  "pagina": "makro-02-4",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Bolso Termico Arohome 46X32X36",
+  "precio": 37999,
+  "pagina": "makro-02-4",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Paleta x Kg (A/V Y Feteado)",
+  "precio": 14899,
+  "pagina": "makro-03-1",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Roast Beef x Kg (A/V Y Feteado)",
+  "precio": 14399,
+  "pagina": "makro-03-1",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Pollo Congelado x Kg",
+  "precio": 2699,
+  "pagina": "makro-03-1",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Papas McCain Tradicional x 700Gr",
+  "precio": 4499,
+  "pagina": "makro-03-1",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Queso Cremoso Barraza x Kg",
+  "precio": 940,
+  "pagina": "makro-03-1",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Fideos Matarazzo Variedad x 500 Gr",
+  "precio": 1375,
+  "pagina": "makro-03-1",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Atún Desmenuzado M&K Aceite / Natural x 170 Gr",
+  "precio": 1149,
+  "pagina": "makro-03-1",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Papas Fritas Krachitos Tradicional / Americano x 420 Gr",
+  "precio": 7499,
+  "pagina": "makro-03-1",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Galletitas Crackers M&K x 505 Gr",
+  "precio": 1999,
+  "pagina": "makro-03-1",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Cerveza Quilmes Cristal x 710 Ml",
+  "precio": 2399,
+  "pagina": "makro-03-1",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Shampoo / Acondicionador Elvive Variedad x 400 Ml",
+  "precio": 8399,
+  "pagina": "makro-03-1",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Rollo Cocina Elegante 3U x 50P",
+  "precio": 1389,
+  "pagina": "makro-03-1",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Medallones de Carne y Soja Swift x 12 Un / 828 Gr",
+  "precio": 12999,
+  "pagina": "makro-03-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Yogur Milkaut Variedad x 900 Gr / 1.2 Kg",
+  "precio": 2699,
+  "pagina": "makro-03-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Crocantes Pollo Grangys Tiritas / Nuggets x 400 Gr",
+  "precio": 3200,
+  "pagina": "makro-03-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Queso Rallado La Paulina x 40 Gr",
+  "precio": 1349,
+  "pagina": "makro-03-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Salamin Et Negra Av Fam Grion x Kg",
+  "precio": 849,
+  "pagina": "makro-03-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Jamon Crudo Fet Fam Grion x Kg",
+  "precio": 2900,
+  "pagina": "makro-03-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Aceite Girasol Legítimo x 900 Cc",
+  "precio": 2699,
+  "pagina": "makro-03-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Arroz Parboil Dos Hermanos x 500Gr",
+  "precio": 849,
+  "pagina": "makro-03-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Harina 000 Victoria Pqx1Kg",
+  "precio": 699,
+  "pagina": "makro-03-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Salsa Golf Natura x 250 Gr",
+  "precio": 1599,
+  "pagina": "makro-03-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Mostaza Original Savora x 500 Gr",
+  "precio": 2499,
+  "pagina": "makro-03-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Café molido Cabrales variedad x 190 / 250 gr",
+  "precio": 1669,
+  "pagina": "makro-03-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Galletitas surtido Lía x 400 gr",
+  "precio": 1669,
+  "pagina": "makro-03-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Cacao Nesquik S/Tacc x 800 gr",
+  "precio": 7999,
+  "pagina": "makro-03-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Azúcar M&K x 1 kg",
+  "precio": 1149,
+  "pagina": "makro-03-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Gaseosa Cunnington variedad x 2.25 l",
+  "precio": 4999,
+  "pagina": "makro-03-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Mermelada frutilla BC x 390 gr",
+  "precio": 4999,
+  "pagina": "makro-03-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Maní salado sin piel Aro x 1 kg",
+  "precio": 6499,
+  "pagina": "makro-03-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Yerba mate Rosamonte x 500 gr",
+  "precio": 1499,
+  "pagina": "makro-03-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Galletitas variedad regular x 390 gr Terrabusi",
+  "precio": 2189,
+  "pagina": "makro-03-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Americano Gancia x 1.25 ml",
+  "precio": 1599,
+  "pagina": "makro-03-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Agua Cellier sin/con gas BT x 2 l",
+  "precio": 979,
+  "pagina": "makro-03-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Jabón Plusbelle variedad x 120 gr",
+  "precio": 869,
+  "pagina": "makro-03-6",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Papel higiénico M&K simple hoja blanco 4 un x 80 mt",
+  "precio": 2849,
+  "pagina": "makro-03-6",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Desodorante AP Rexona variedad x 50 gr",
+  "precio": 2099,
+  "pagina": "makro-03-6",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Cartucho Gillette Mach3 sensible/carbon x 2 un",
+  "precio": 8999,
+  "pagina": "makro-03-6",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Jabón líquido diluible Ace x 500 ml",
+  "precio": 5699,
+  "pagina": "makro-03-6",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Desodorante Dove original x 250 ml",
+  "precio": 4999,
+  "pagina": "makro-03-6",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Suavizante Downy variedad x 450 / 500 ml",
+  "precio": 4999,
+  "pagina": "makro-03-6",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Lavandina Ayudín lavanda/glacier x 2 l",
+  "precio": 2699,
+  "pagina": "makro-03-6",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Carro Metalico Arohome 40x35x76Cm",
+  "precio": 29999,
+  "pagina": "makro-03-7",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Alimento Pedigree Carne /Pollo / Vegetal x 15Kg",
+  "precio": 42499,
+  "pagina": "makro-03-7",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Carre Sin Hueso Congelado x Kg",
+  "precio": 7999,
+  "pagina": "makro-04-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Hamburguesa Aro 40U X122Gr",
+  "precio": 89999,
+  "pagina": "makro-04-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Medallones Aro De Pollo x 2Kg",
+  "precio": 19999,
+  "pagina": "makro-04-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Manteca S/S Aro Chef 2.5Kg",
+  "precio": 30999,
+  "pagina": "makro-04-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Crema De Leche Past Aro Chef 5L",
+  "precio": 31999,
+  "pagina": "makro-04-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Jamon Cocico Clasico Paladini X100Gr",
+  "precio": 1400,
+  "pagina": "makro-04-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Mortadela Cañon Paladini 100Gr",
+  "precio": 950,
+  "pagina": "makro-04-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Jamon Cocido Sorrento x100GR",
+  "precio": 880,
+  "pagina": "makro-04-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Panceta Ahumada 1997 x 100 Gr",
+  "precio": 1700,
+  "pagina": "makro-04-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Fiambre Turin Para Emparedados x 100 Gr",
+  "precio": 530,
+  "pagina": "makro-04-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Pata C/Cuero Don Antonino x 100 Gr",
+  "precio": 750,
+  "pagina": "makro-04-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Tapa De Empnadas La Santiagueña Rotisera X60U",
+  "precio": 7199,
+  "pagina": "makro-04-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Salchicha Patyviena Gastronómica x 18 Un",
+  "precio": 10799,
+  "pagina": "makro-04-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Pionono Aro Gastronómico x 300Gr",
+  "precio": 2999,
+  "pagina": "makro-04-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Aceite Siglo De Oro Mezcla x 5Lt",
+  "precio": 13999,
+  "pagina": "makro-04-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Aceite De Oliva Oliovita x 5 Lt",
+  "precio": 99999,
+  "pagina": "makro-04-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Harina 000 Morixe X25Kg",
+  "precio": 21699,
+  "pagina": "makro-04-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Yerba Baldo Tradicional Pqx5Kg",
+  "precio": 52999,
+  "pagina": "makro-04-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Mayonesa Hellmanns Clásica x 2.750 Kg",
+  "precio": 13499,
+  "pagina": "makro-04-4",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Vinagre De Alcohol Aro x 5 L",
+  "precio": 3999,
+  "pagina": "makro-04-4",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Salsa De Soja Tahiti x 5 Lt",
+  "precio": 21999,
+  "pagina": "makro-04-4",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Choclo Amarillo En Grano Aro x 2600G",
+  "precio": 8899,
+  "pagina": "makro-04-4",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Cafe Instantáneo Dolca Variedad X 1Kg",
+  "precio": 40999,
+  "pagina": "makro-04-4",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Café Grano Gimoka Armonios x 1 Kg",
+  "precio": 50899,
+  "pagina": "makro-04-4",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Pure De Papas Aro Bolsa x 2 Kg",
+  "precio": 19799,
+  "pagina": "makro-04-4",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Fecula De Maíz Maízena x 2 Kg",
+  "precio": 11999,
+  "pagina": "makro-04-4",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Pan Rallado/Rebopzador Preferido x 5Kg",
+  "precio": 12699,
+  "pagina": "makro-04-4",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Cacao Nesquik Choco x 2KG",
+  "precio": 16999,
+  "pagina": "makro-04-4",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Vino V De Balbo Borg Btx 1.125L",
+  "precio": 2799,
+  "pagina": "makro-04-5",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Jabon Liquido M&K x 800 Ml",
+  "precio": 2099,
+  "pagina": "makro-04-5",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Papel Higiénico Aro Simple Hoja Blanco 24 Un x 50 M",
+  "precio": 12999,
+  "pagina": "makro-04-5",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Suavizante Clásico Profesional Comfort x 5 Lt",
+  "precio": 15999,
+  "pagina": "makro-04-5",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Bolsa Camiseta Aro 45X60 X 100 U",
+  "precio": 10899,
+  "pagina": "makro-04-5",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Rollo De Papel Aluminio Roluminio 38 Cm x 40 M",
+  "precio": 29999,
+  "pagina": "makro-04-5",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Budin Don Satur Variedad X 190 G",
+  "precio": 1349,
+  "pagina": "makro-05-1",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Turron Georgalos De Mani X 80 G",
+  "precio": 899,
+  "pagina": "makro-05-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Budin M&K Variedad X 170 G",
+  "precio": 699,
+  "pagina": "makro-05-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Budin Aro Variedad X 180 G",
+  "precio": 899,
+  "pagina": "makro-05-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "Budin Bon Mase Variedad X 160 G",
+  "precio": 1399,
+  "pagina": "makro-05-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "VINCHA NAVIDEÑA KREA NAV26",
+  "precio": 2749,
+  "pagina": "makro-05-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "SET 12 ESFERAS, Variedad 6 cm",
+  "precio": 2499,
+  "pagina": "makro-05-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "ARBOL N1 MESA KREA 60 cm",
+  "precio": 6199,
+  "pagina": "makro-05-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "ARBOL N12 KREA, 210 cm 942 ramas",
+  "precio": 23999,
+  "pagina": "makro-05-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "ARBOL N6 PR KREA 180 cm 500 ramas",
+  "precio": 23999,
+  "pagina": "makro-05-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "ARBOL N9 BERRIES KREA 180 cm 750 ramas",
+  "precio": 34999,
+  "pagina": "makro-05-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "CASCANUEZ CLASICO KREA 36CM",
+  "precio": 12499,
+  "pagina": "makro-05-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "VELA VOTIVA KREA Dorada/roja",
+  "precio": 699,
+  "pagina": "makro-05-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "LUCES LED FUNC KREA Blanca x200 un",
+  "precio": 16999,
+  "pagina": "makro-05-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Makro",
+  "texto": "LUCES LED FUNC KREA Blanca x 100 / color x 100 un",
+  "precio": 10499,
+  "pagina": "makro-05-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "NATURA Aceite girasol x900cc.",
+  "precio": 3299,
+  "pagina": "vital-01-1",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "DON VICENTE Pastas",
+  "precio": 2449,
+  "pagina": "vital-01-1",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "LEDESMA Azúcar x1kg.",
+  "precio": 1249,
+  "pagina": "vital-01-1",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "MORIXE Harina 000 x1kg.",
+  "precio": 779,
+  "pagina": "vital-01-1",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "OREO Galletitas 3u.x118gr.",
+  "precio": 3599,
+  "pagina": "vital-01-1",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "VILLA DEL SUR Agua bidon x6.2lt.",
+  "precio": 3499,
+  "pagina": "vital-01-1",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "CORONA Cerveza botella NR x710cc.",
+  "precio": 4369,
+  "pagina": "vital-01-1",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "ALMA MORA Vino malbec x750cc.",
+  "precio": 4299,
+  "pagina": "vital-01-1",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "DOVE Antitranspirante aerosol 72hs x150ml.",
+  "precio": 3449,
+  "pagina": "vital-01-1",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "COLGATE Crema dental original x180gr.",
+  "precio": 4599,
+  "pagina": "vital-01-1",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "PANTENE PRO-V Shampoo restauracion x400ml.",
+  "precio": 5799,
+  "pagina": "vital-01-1",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "SKIP Jabón líquido d/p x3lt.",
+  "precio": 8489,
+  "pagina": "vital-01-1",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "SUSSEX Rollo de cocina megaprollo x200p.",
+  "precio": 1899,
+  "pagina": "vital-01-1",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "AYUDIN Lavandina original x1lt.",
+  "precio": 949,
+  "pagina": "vital-01-1",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "VACÍO DE CERDO Campo Austral cong. e/v.xkg.",
+  "precio": 10999,
+  "pagina": "vital-01-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "MATAMBRE Swift xkg.",
+  "precio": 13999,
+  "pagina": "vital-01-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "PECETO Swift xkg.",
+  "precio": 19999,
+  "pagina": "vital-01-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "COLITA DE CUADRIL Swift xkg.",
+  "precio": 19999,
+  "pagina": "vital-01-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "SUPERCREM Queso cremoso horma xkg.",
+  "precio": 7899,
+  "pagina": "vital-01-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "LAS 3 NIÑAS Leche t/b.1lt.",
+  "precio": 1899,
+  "pagina": "vital-01-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "CASANCREM Queso crema x480gr.",
+  "precio": 6189,
+  "pagina": "vital-01-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "LA PAULINA Manteca x200gr.",
+  "precio": 3799,
+  "pagina": "vital-01-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "S&P Pionono x180gr.",
+  "precio": 1899,
+  "pagina": "vital-01-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "LA PAULINA Dulce de leche familiar x400gr.",
+  "precio": 3199,
+  "pagina": "vital-01-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "MC CAIN Papas corte tradicional x700gr.",
+  "precio": 4499,
+  "pagina": "vital-01-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "UNION GANADERA Hamburguesas clásicas 12u.x83gr.",
+  "precio": 20990,
+  "pagina": "vital-01-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "SIBARITA Pizza mozarella doble x940gr.",
+  "precio": 14999,
+  "pagina": "vital-01-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "VENTILADOR DE PIE 18\" PLÁSTICO",
+  "precio": 59000,
+  "pagina": "vital-01-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "PAVA ELECTRICA VTL C/DISPLAY 1.7LT",
+  "precio": 45000,
+  "pagina": "vital-01-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "TORRE DE SONIDO VTL 40W",
+  "precio": 180000,
+  "pagina": "vital-01-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "2 SILLAS DE ALUMINIO TRAMONTINA + 1 CONSERVADORA 34LTS",
+  "precio": 78000,
+  "pagina": "vital-01-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "MONOPATIN PLEGABLE CON LUCES",
+  "precio": 27000,
+  "pagina": "vital-01-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "NATURA Aceite girasol x900cc.",
+  "precio": 3299,
+  "pagina": "vital-02-01",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "LEDESMA Azúcar x1kg.",
+  "precio": 1249,
+  "pagina": "vital-02-01",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "OREO Galletitas 3u.x118gr.",
+  "precio": 3589,
+  "pagina": "vital-02-01",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "HELLMANNS Mayonesa d/p x237gr.",
+  "precio": 1089,
+  "pagina": "vital-02-01",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "S&P Coctel de 5 frutas x820gr.",
+  "precio": 2999,
+  "pagina": "vital-02-01",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "S&P Queso cremoso xkg.",
+  "precio": 7599,
+  "pagina": "vital-02-01",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Leche Angelita tb x1lt.",
+  "precio": 1649,
+  "pagina": "vital-02-01",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "VILLA DEL SUR Agua bidon x6.2lt.",
+  "precio": 3499,
+  "pagina": "vital-02-01",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "VIÑAS DE ALVEAR Vino tinto.x1.125lt.",
+  "precio": 1949,
+  "pagina": "vital-02-01",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "REXONA Odorono Antitranspirante crema x60gr.",
+  "precio": 1899,
+  "pagina": "vital-02-01",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "SEDAL Shampoo/Acondicionador x300ml.",
+  "precio": 2179,
+  "pagina": "vital-02-01",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "PRESTOBARBA2 Máquina ultragrip2 x1u.",
+  "precio": 919,
+  "pagina": "vital-02-01",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "CIF Detergente bioactive x500ml.",
+  "precio": 2289,
+  "pagina": "vital-02-01",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "POETT Limpiador x900cc.",
+  "precio": 1359,
+  "pagina": "vital-02-01",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "LYSOFORM Desinfectante de ambiente x360cc.",
+  "precio": 2999,
+  "pagina": "vital-02-01",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "PLUSBELLE Shampoo y Acondicionador x1lt",
+  "precio": 2749,
+  "pagina": "vital-02-02",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "DOVE Jabon crema original 3ux90g",
+  "precio": 4499,
+  "pagina": "vital-02-02",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "DOVE Shampoo y Acondicionador x200ml",
+  "precio": 3149,
+  "pagina": "vital-02-02",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "SEDAL Shampoo y Acondicionador x340ml",
+  "precio": 3849,
+  "pagina": "vital-02-02",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "H&S Shampoo x375ml",
+  "precio": 7649,
+  "pagina": "vital-02-02",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "DOVE Jabon liq a/bact d/px220ml",
+  "precio": 2789,
+  "pagina": "vital-02-02",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "ALGABO Jabon liquido mix doypack x300ml",
+  "precio": 1199,
+  "pagina": "vital-02-02",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "LORD CHESELINE Gel extra fijación x150gr",
+  "precio": 3049,
+  "pagina": "vital-02-02",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "DOVE Mascarilla capilar x300gr",
+  "precio": 6929,
+  "pagina": "vital-02-02",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "AXE Desodorante bodyspray x150ml",
+  "precio": 2899,
+  "pagina": "vital-02-02",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "CHESTER ICE Desodorante corporal x250ml",
+  "precio": 4479,
+  "pagina": "vital-02-02",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "REXONA Antitranspirante x50gr",
+  "precio": 2099,
+  "pagina": "vital-02-02",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "DOVE Desodorante en barra original x50g",
+  "precio": 6079,
+  "pagina": "vital-02-02",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "COLGATE Crema dent ultra blanco x90g",
+  "precio": 2399,
+  "pagina": "vital-02-03",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "COLGATE Crema dental kids fresa x50g",
+  "precio": 2579,
+  "pagina": "vital-02-03",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "COLGATE Pack prot anticaries 3x90g",
+  "precio": 5899,
+  "pagina": "vital-02-03",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "SENSODYNE Crema dental limp profunda x90g",
+  "precio": 4599,
+  "pagina": "vital-02-03",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "COLGATE Cepillo dental triple accion.M 2x1",
+  "precio": 3299,
+  "pagina": "vital-02-03",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "ESTRELLA Algodon clasico x 75gr",
+  "precio": 849,
+  "pagina": "vital-02-03",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Q-SOFT Hisopos pote x100u",
+  "precio": 1699,
+  "pagina": "vital-02-03",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "JOHNSON Shampoo y acond baby x200ml",
+  "precio": 5789,
+  "pagina": "vital-02-03",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "NIVEA SUN Prot solar inv finis F50x150ml",
+  "precio": 10379,
+  "pagina": "vital-02-03",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "NIVEA SUN Prot solar ph70 bs65 ps50 x200ml",
+  "precio": 14989,
+  "pagina": "vital-02-03",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "NIVEA SUN Prot solar ph30 ks60 x200ml",
+  "precio": 14449,
+  "pagina": "vital-02-03",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "LADYSOFT Toa fem normal suave c/a x8u",
+  "precio": 1799,
+  "pagina": "vital-02-04",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "CALIPSO Prot diarios normal suave x50u",
+  "precio": 789,
+  "pagina": "vital-02-04",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "NOSOTRAS Protectores diarios esencial sua x20u",
+  "precio": 1229,
+  "pagina": "vital-02-04",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "KOTEX Protectores diarios esencial x20u",
+  "precio": 2399,
+  "pagina": "vital-02-04",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "CAREFREE Protectores diarios prot largos x20u",
+  "precio": 2899,
+  "pagina": "vital-02-04",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "NOSOTRAS Protectores diarios largos x80u",
+  "precio": 7999,
+  "pagina": "vital-02-04",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "LADYSOFT Toalla femenina nocturna c/a x8u",
+  "precio": 1099,
+  "pagina": "vital-02-04",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "SIEMPRE LIBRE Toalla femenina especial c/a x8u",
+  "precio": 1499,
+  "pagina": "vital-02-04",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "CALIPSO Toalla femenina normal c/a x16u",
+  "precio": 1289,
+  "pagina": "vital-02-04",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "DONCELLA Toalla femenina normal s/perf c/a x16u",
+  "precio": 1319,
+  "pagina": "vital-02-04",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "KOTEX Toalla femenina normal c/a x32u",
+  "precio": 9999,
+  "pagina": "vital-02-04",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "SIEMPRE LIBRE Toalla femenina adapt plus c/ax32u",
+  "precio": 10229,
+  "pagina": "vital-02-04",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "PLENITUD Toalla incontinencia femme largo x14u",
+  "precio": 3459,
+  "pagina": "vital-02-04",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "COTIDIAN LADY Toalla incont maxi x16u",
+  "precio": 11899,
+  "pagina": "vital-02-04",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Magistral Detergente limon x300ml",
+  "precio": 1579,
+  "pagina": "vital-02-05",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Granby Jabon liquido d/p x3lt",
+  "precio": 5899,
+  "pagina": "vital-02-05",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Ala Camellito Jabon liquido d/p x450ml",
+  "precio": 2779,
+  "pagina": "vital-02-05",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Skip Jabon liquido bt x800ml",
+  "precio": 6889,
+  "pagina": "vital-02-05",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Vivere Suavizante d/p x900cc",
+  "precio": 2189,
+  "pagina": "vital-02-05",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Comfort Suavizante x500ml",
+  "precio": 3989,
+  "pagina": "vital-02-05",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Cif Limpiador expert d/p 450ml",
+  "precio": 1429,
+  "pagina": "vital-02-05",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Mr Musculo Limp cocina antigr d/p x450ml",
+  "precio": 1689,
+  "pagina": "vital-02-05",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Cif Desinfectante aerosol x360cc",
+  "precio": 2969,
+  "pagina": "vital-02-05",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Glade Desodorante auto gel x70gr",
+  "precio": 3399,
+  "pagina": "vital-02-05",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Vim Canasta solida poderx6 lavan x50/55g",
+  "precio": 2899,
+  "pagina": "vital-02-05",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Pato Canasta liquido repuesto 50ml",
+  "precio": 4489,
+  "pagina": "vital-02-05",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Procenex Limpiador desinf orig x900cc",
+  "precio": 2399,
+  "pagina": "vital-02-05",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Poett Desinfectante x4lt",
+  "precio": 7999,
+  "pagina": "vital-02-05",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Ayudin Lavandina t/poder x1lt",
+  "precio": 1429,
+  "pagina": "vital-02-06",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Lysoform Desinfectante x285cc",
+  "precio": 2899,
+  "pagina": "vital-02-06",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Elegante Papel hig blanco h/s 6x30mts",
+  "precio": 1989,
+  "pagina": "vital-02-06",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Higienol Papel hig con yapa d/h 4x50mt",
+  "precio": 4899,
+  "pagina": "vital-02-06",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Blem Lustramuebles x360ml",
+  "precio": 3799,
+  "pagina": "vital-02-06",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Off Repelente family aerosol x165ml",
+  "precio": 4699,
+  "pagina": "vital-02-06",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Off Repelente extra duracion aerosol x165ml",
+  "precio": 7299,
+  "pagina": "vital-02-06",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Raid Espirales x4u",
+  "precio": 769,
+  "pagina": "vital-02-06",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Fuyi Tabletas x24u",
+  "precio": 4199,
+  "pagina": "vital-02-06",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Raid Tabletas Rapida acción x24u",
+  "precio": 4599,
+  "pagina": "vital-02-06",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Fuyi Liquido electrico +aparato x32.9ml",
+  "precio": 5499,
+  "pagina": "vital-02-06",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Bonux Papel higienico texturado hoja simple 4ux30m",
+  "precio": 1199,
+  "pagina": "vital-02-07",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Bonux Rollo de cocina 3ux100p",
+  "precio": 2999,
+  "pagina": "vital-02-07",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Bonux Papel higiénico max hoja simple 6ux80m",
+  "precio": 4999,
+  "pagina": "vital-02-07",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Bonux Servilletas 33x33cmx140u",
+  "precio": 2199,
+  "pagina": "vital-02-07",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Carmel Pañuelos mini pocket 6x8u",
+  "precio": 899,
+  "pagina": "vital-02-07",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Carmel Alcohol fino x1lt",
+  "precio": 4299,
+  "pagina": "vital-02-07",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Carmel Jabon glicerina 3ux90gr",
+  "precio": 2499,
+  "pagina": "vital-02-07",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Bonux Jabon liquido d/p x800ml",
+  "precio": 1699,
+  "pagina": "vital-02-07",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Bonux Jabon en pan puro x200g",
+  "precio": 949,
+  "pagina": "vital-02-07",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Bonux Limpiador vidrio d/p x450ml",
+  "precio": 1299,
+  "pagina": "vital-02-07",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Bonux Bolsa residuos c/fa 45x55 20u",
+  "precio": 3499,
+  "pagina": "vital-02-07",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Bonux Papel film repuesto 38cmx300mt",
+  "precio": 13999,
+  "pagina": "vital-02-07",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Bonux Palillero x18u",
+  "precio": 9999,
+  "pagina": "vital-02-07",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Circus Vino Malbec/cabernet x750cc",
+  "precio": 3499,
+  "pagina": "vital-02-08",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Alaris Vino malbec/cabernet x750cc",
+  "precio": 3149,
+  "pagina": "vital-02-08",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Santa Julia Vino malbec/cabernet x750cc",
+  "precio": 4299,
+  "pagina": "vital-02-08",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Don David Vino malbec/cabernet x750cc",
+  "precio": 6999,
+  "pagina": "vital-02-08",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Santa Julia Vino tardio blanco x500cc",
+  "precio": 5399,
+  "pagina": "vital-02-08",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "San Telmo Vino malbec/cabernet x750cc",
+  "precio": 2999,
+  "pagina": "vital-02-08",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Familia Gascon Vino malbec/cabernet x750cc",
+  "precio": 4999,
+  "pagina": "vital-02-08",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Cantus Vino chenin dulce x750cc",
+  "precio": 3199,
+  "pagina": "vital-02-08",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Profugo Vino Frutos Rojos/especias X750CC",
+  "precio": 2999,
+  "pagina": "vital-02-08",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Oveja Black Vino Malbec X750CC",
+  "precio": 2999,
+  "pagina": "vital-02-08",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Fernet 1882 cola/pomelo x473cc",
+  "precio": 3079,
+  "pagina": "vital-02-09",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "MARCELA Aperitivo americano x950cc",
+  "precio": 3899,
+  "pagina": "vital-02-09",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "BRANCA Fernet menta x450cc",
+  "precio": 7299,
+  "pagina": "vital-02-09",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "JOHNNIE WALKER Whisky etiq.negra x750cc",
+  "precio": 53999,
+  "pagina": "vital-02-09",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "SMIRNOFF Vodka italia x700cc",
+  "precio": 7999,
+  "pagina": "vital-02-09",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "BOMBAY SAPPHIRE Gin x750cc",
+  "precio": 29299,
+  "pagina": "vital-02-09",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "GORDON'S Gin london dry x700cc",
+  "precio": 13299,
+  "pagina": "vital-02-09",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "MERLE Gin sabores x750ml",
+  "precio": 8999,
+  "pagina": "vital-02-09",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "BACARDI Ron blanco x700cc",
+  "precio": 18999,
+  "pagina": "vital-02-09",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "DOBLE Whisky V etiqueta negra x200cc",
+  "precio": 1699,
+  "pagina": "vital-02-09",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "ARCOR Jugo en polvo x15g",
+  "precio": 299,
+  "pagina": "vital-02-10",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "VILLA DEL SUR Agua mineral x2.5/2.25lt",
+  "precio": 1799,
+  "pagina": "vital-02-10",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "VILLA DEL SUR Agua mineral x600cc",
+  "precio": 1349,
+  "pagina": "vital-02-10",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "SPEED Energizante x473cc",
+  "precio": 2249,
+  "pagina": "vital-02-10",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "BAGGIO PRONTO Jugo x1.5lt",
+  "precio": 2399,
+  "pagina": "vital-02-10",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "BRIO Agua saborizada manzana x1.5lt",
+  "precio": 1249,
+  "pagina": "vital-02-10",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "TERMA Amargo x1.35lt",
+  "precio": 1929,
+  "pagina": "vital-02-10",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "FAVORITA Fideos x500gr",
+  "precio": 689,
+  "pagina": "vital-02-11",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "DE LA HUERTA T/B Pure de tomate x530gr",
+  "precio": 999,
+  "pagina": "vital-02-11",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "KNORR Pasta lista x200g",
+  "precio": 3099,
+  "pagina": "vital-02-11",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "CICA Fideos x500g",
+  "precio": 639,
+  "pagina": "vital-02-11",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "GALLO Risotto x240grs",
+  "precio": 3299,
+  "pagina": "vital-02-11",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "DOS HERMANOS Arroz parboil x500gr",
+  "precio": 849,
+  "pagina": "vital-02-11",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "VITINA Semola clasica x500gr",
+  "precio": 2999,
+  "pagina": "vital-02-11",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "PREFERIDO Pan rallado fortificado x500gr",
+  "precio": 1279,
+  "pagina": "vital-02-11",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "NOEL Salsa doy pack x340gr",
+  "precio": 1049,
+  "pagina": "vital-02-11",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "MORIXE Harina 0000 x1kg",
+  "precio": 1079,
+  "pagina": "vital-02-11",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "LEGITIMO Aceite girasol x3lt",
+  "precio": 9799,
+  "pagina": "vital-02-11",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "FRITOLIM Aceite aerosol manteca x120gr",
+  "precio": 3599,
+  "pagina": "vital-02-11",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "MORIXE Aceite oliva ext/virgen petx500ml",
+  "precio": 8999,
+  "pagina": "vital-02-11",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "KNORR Caldo deshidratado x2u",
+  "precio": 399,
+  "pagina": "vital-02-12",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "DOS ANCLAS Sal fina trilaminado x500gr",
+  "precio": 929,
+  "pagina": "vital-02-12",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "HELLMANNS Ketchup vegano sachet x60g",
+  "precio": 749,
+  "pagina": "vital-02-12",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "NATURA Ketchup doy pack x250g",
+  "precio": 1199,
+  "pagina": "vital-02-12",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "SAVORA Mostaza original doypack x500gr",
+  "precio": 2499,
+  "pagina": "vital-02-12",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "NATURA Mostaza doy pack x250gr",
+  "precio": 799,
+  "pagina": "vital-02-12",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "MAYOLIVA Mayonesa sachet x125gr",
+  "precio": 1099,
+  "pagina": "vital-02-12",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "MINERVA Jugo de limon pet x250ml",
+  "precio": 1249,
+  "pagina": "vital-02-12",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "DOS ANCLAS Sal gruesa paquete x1kg",
+  "precio": 1449,
+  "pagina": "vital-02-12",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "MAGGI Caldo x6u",
+  "precio": 789,
+  "pagina": "vital-02-12",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "CASALTA Vinagre alcohol pet x1lt",
+  "precio": 1199,
+  "pagina": "vital-02-12",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "ARLISTAN Cafe Instantaneo frasco x50gr",
+  "precio": 2299,
+  "pagina": "vital-02-13",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "TODDY EXTREMO Cacao con vitaminas x360g",
+  "precio": 2599,
+  "pagina": "vital-02-13",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "SUPER CABRALES Cafe molido x250",
+  "precio": 9999,
+  "pagina": "vital-02-13",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "LA VIRGINIA Cafe Inst cappucci d/p x125g",
+  "precio": 2999,
+  "pagina": "vital-02-13",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "HILERET LIGHT Azucar light x250gr",
+  "precio": 1079,
+  "pagina": "vital-02-13",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "DOS ANCLAS Azucar Impalpable x300gr",
+  "precio": 2299,
+  "pagina": "vital-02-13",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "DOS ANCLAS Coco rallado x40gr",
+  "precio": 1299,
+  "pagina": "vital-02-13",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "QUAKER Avena Instantanea x280g",
+  "precio": 1799,
+  "pagina": "vital-02-13",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "EXQUISITA Helado en polvo vain.x52/55gr",
+  "precio": 1299,
+  "pagina": "vital-02-13",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "NUTRIFOODS Copos azucarados x1kg",
+  "precio": 5199,
+  "pagina": "vital-02-13",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "LASFOR Almohaditas rell x500gr",
+  "precio": 4699,
+  "pagina": "vital-02-13",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "EMETH Dulce de batata 500g",
+  "precio": 1499,
+  "pagina": "vital-02-13",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "NOEL Dulce de batata caja x5kg",
+  "precio": 10999,
+  "pagina": "vital-02-13",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "DOLCA Cafe Instantaneo suave d/p x100g",
+  "precio": 4249,
+  "pagina": "vital-02-14",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "NESCAFE Cafe Inst traldicion x160/170g",
+  "precio": 10999,
+  "pagina": "vital-02-14",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "NESCAFE Cafe molido tostado x190g",
+  "precio": 9999,
+  "pagina": "vital-02-14",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "NESQUIK Leche chocolatada tb x200ml",
+  "precio": 989,
+  "pagina": "vital-02-14",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "NESQUIK Cacao s/tacc x800g",
+  "precio": 7499,
+  "pagina": "vital-02-14",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "LA LECHERA Leche polvo nutri/fuer x800g",
+  "precio": 8999,
+  "pagina": "vital-02-14",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "TRIX Cereal frutal x230g / Cereal NESQUIK chocolate x210g",
+  "precio": 4399,
+  "pagina": "vital-02-14",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "MAGGI Pure de papa original instantáneo/cremoso x125g",
+  "precio": 1899,
+  "pagina": "vital-02-14",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "LEDESMA Azucar light x500gr",
+  "precio": 1249,
+  "pagina": "vital-02-15",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "LEDESMA Azucar rublo mascabo bolsa x800g",
+  "precio": 1399,
+  "pagina": "vital-02-15",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "LEDESMA Azucar superior sobre x1000u",
+  "precio": 13999,
+  "pagina": "vital-02-15",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "LEDESMA Edulcorante sucra sobre x50u",
+  "precio": 879,
+  "pagina": "vital-02-15",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "LEDESMA Edulcorante sucra sobre x400u",
+  "precio": 5299,
+  "pagina": "vital-02-15",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "LEDESMA Edulcorante stevia sob x100u",
+  "precio": 2099,
+  "pagina": "vital-02-15",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "DOMINO Edulcorante clasico x500ml",
+  "precio": 1799,
+  "pagina": "vital-02-15",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "AMANDA Yerba tradicional x500g",
+  "precio": 1519,
+  "pagina": "vital-02-16",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "ROSAMONTE Yerba 55 x1kg",
+  "precio": 2849,
+  "pagina": "vital-02-16",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "PIPORE Yerba suave clasica x500gr",
+  "precio": 1599,
+  "pagina": "vital-02-16",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "CANARIAS Yerba tradicional x500g",
+  "precio": 5999,
+  "pagina": "vital-02-16",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "CRUZ MALTA Yerba tradicional x1kg",
+  "precio": 3099,
+  "pagina": "vital-02-16",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "ROMANCE Yerba x2kg",
+  "precio": 5499,
+  "pagina": "vital-02-16",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "CACHAMATE Yerba x500g Rosa Amarilla - Serrana",
+  "precio": 1639,
+  "pagina": "vital-02-16",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "VERDEFLOR Yerba x1kg",
+  "precio": 2999,
+  "pagina": "vital-02-16",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "LA MERCED Yerba campo sur liviana x1kg",
+  "precio": 4799,
+  "pagina": "vital-02-16",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "LA VIRGINIA Te x100u",
+  "precio": 3099,
+  "pagina": "vital-02-16",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "TARAGUI Te filtro diamantado s/ ens. x50sq",
+  "precio": 1799,
+  "pagina": "vital-02-16",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "TARAGUI Mate cocido sobre.hermetic x40sq",
+  "precio": 3299,
+  "pagina": "vital-02-16",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "COSMICO Mate cocido x50sq",
+  "precio": 2799,
+  "pagina": "vital-02-16",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "UNION Mate cocido f/ diaman. s/ens. x100u",
+  "precio": 4299,
+  "pagina": "vital-02-16",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Polvorita Galletitas rellenas x81g",
+  "precio": 469,
+  "pagina": "vital-02-17",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Terrabusi Galletitas variedad x390gr",
+  "precio": 2145,
+  "pagina": "vital-02-17",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Opera Obleas x55gr",
+  "precio": 699,
+  "pagina": "vital-02-17",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Trio Pepas x320/350gr",
+  "precio": 1549,
+  "pagina": "vital-02-17",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Mellizas Galletitas 3ux110gr",
+  "precio": 3299,
+  "pagina": "vital-02-17",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Cofler Galletitas rellenas x85g",
+  "precio": 999,
+  "pagina": "vital-02-17",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Hojalmar Galletita triangulo / larguita x150gr",
+  "precio": 1629,
+  "pagina": "vital-02-17",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Riera Tostadas 100% integral - equillibrio lightx200g",
+  "precio": 1489,
+  "pagina": "vital-02-17",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Billiken Caramelos x600gr",
+  "precio": 4299,
+  "pagina": "vital-02-17",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Rhodesia Oblea mini x60g",
+  "precio": 2049,
+  "pagina": "vital-02-17",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Mentos Caramelos x29.5g",
+  "precio": 699,
+  "pagina": "vital-02-17",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "MR POP'S Chupetin evolution x24u",
+  "precio": 5199,
+  "pagina": "vital-02-17",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Auto Radio Ctrl F1 Varios Modelos 01:18",
+  "precio": 29000,
+  "pagina": "vital-02-18",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Set Muñeca Paraiso de Mascotas / Dentista",
+  "precio": 25000,
+  "pagina": "vital-02-18",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Monopatin Plegable con Luces",
+  "precio": 27000,
+  "pagina": "vital-02-18",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Bebote Lokotoys Drink C/Accesorios 40Cm",
+  "precio": 19000,
+  "pagina": "vital-03-1",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Set Muñeca Consultorio",
+  "precio": 15000,
+  "pagina": "vital-03-1",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Camion Transportador con 12 Autos",
+  "precio": 35000,
+  "pagina": "vital-03-1",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Vehiculo Camuflado Lanard C/ Luz y Sonid",
+  "precio": 25000,
+  "pagina": "vital-03-1",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Gimnasio Infantil Jungla",
+  "precio": 29000,
+  "pagina": "vital-03-1",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Cubo Didactico Winfun Lado-A-Lado",
+  "precio": 24000,
+  "pagina": "vital-03-1",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "AUTO MAISTO RACING SPEC COLECCION 01:24",
+  "precio": 12000,
+  "pagina": "vital-03-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "SET MUÑECA MOTO",
+  "precio": 35000,
+  "pagina": "vital-03-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "BEBOTE CON COCHECITO 28CM",
+  "precio": 19000,
+  "pagina": "vital-03-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "AVIÓN CAMUFLADO LANARD C/ LUZ Y SONIDO",
+  "precio": 69000,
+  "pagina": "vital-03-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "SET MUSICAL WIN FUN BATERIA C/TECLADO",
+  "precio": 29000,
+  "pagina": "vital-03-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "CAMINADOR MUSICAL WIN FUN",
+  "precio": 49000,
+  "pagina": "vital-03-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "AUTO MAISTO RACING WHIPFLASH",
+  "precio": 29000,
+  "pagina": "vital-03-4",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "SET MUÑECA CON CABALLO",
+  "precio": 35000,
+  "pagina": "vital-03-4",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "BEBOTE ANDADOR UNICORNIO 38CM",
+  "precio": 39000,
+  "pagina": "vital-03-4",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "LANZADOR LANARD CON CARGADOR 9 BOLAS",
+  "precio": 29000,
+  "pagina": "vital-03-4",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "SET PIEZAS ANIMALES BALDE",
+  "precio": 8900,
+  "pagina": "vital-03-4",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "PISTA DE AUTOS VERTICAL PLAY SET",
+  "precio": 29000,
+  "pagina": "vital-03-4",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "PELOTA N5",
+  "precio": 15000,
+  "pagina": "vital-03-5",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "CUATRICICLO 4X4 BATERÍA C/ CONTROL REM",
+  "precio": 390000,
+  "pagina": "vital-03-5",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "BICICLETA R29 VTL",
+  "precio": 330000,
+  "pagina": "vital-03-5",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "BICICLETA BMX 16\" BARBIE/HOTWHEELS",
+  "precio": 180000,
+  "pagina": "vital-03-5",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "CAMA ELASTICA 3X3MTS",
+  "precio": 310000,
+  "pagina": "vital-03-5",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "VENTILADOR DE PIE 18\" PLÁSTICO",
+  "precio": 59000,
+  "pagina": "vital-04-1",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "HORNO PIZZERO ELECTRICO VTL",
+  "precio": 230000,
+  "pagina": "vital-04-1",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "MAQUINA DE HIELO VTL 1.2LT",
+  "precio": 120000,
+  "pagina": "vital-04-1",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "2 SILLAS DE ALUMINIO TRAMONTINA + 1 CONSERVADORA 34LTS",
+  "precio": 78000,
+  "pagina": "vital-04-1",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Matambre Swift xkg",
+  "precio": 13999,
+  "pagina": "vital-05-02",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Colita de cuadril Swift xkg",
+  "precio": 19999,
+  "pagina": "vital-05-02",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Pavita Swift xkg",
+  "precio": 13599,
+  "pagina": "vital-05-02",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Carne picada Swift cong xkg",
+  "precio": 11999,
+  "pagina": "vital-05-02",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Carnaza de paleta Swift xkg",
+  "precio": 13999,
+  "pagina": "vital-05-02",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Peceto Swift xkg",
+  "precio": 19999,
+  "pagina": "vital-05-02",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Lengua Swift cong xkg",
+  "precio": 12499,
+  "pagina": "vital-05-02",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Ribbs Swift black e/v congelado x kg",
+  "precio": 10999,
+  "pagina": "vital-05-02",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Bola de lomo - Cuadrada Swift black e/v xkg",
+  "precio": 15999,
+  "pagina": "vital-05-02",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Carne picada Catter Meat cerdo congelado x500g",
+  "precio": 4499,
+  "pagina": "vital-05-03",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Pecho con manta Campo Austral e/v xkg",
+  "precio": 12999,
+  "pagina": "vital-05-03",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Vacio de cerdo Campo Austral e/v xkg",
+  "precio": 10999,
+  "pagina": "vital-05-03",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Churrasquito Campo Austral e/v xkg",
+  "precio": 12999,
+  "pagina": "vital-05-03",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Ribbs cost/cer Campo Austral e/v xkg",
+  "precio": 13999,
+  "pagina": "vital-05-03",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Matambrito cerdo Campo Austral e/v xkg",
+  "precio": 16999,
+  "pagina": "vital-05-03",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Carre con hueso feteado Campo Austral e/v xkg",
+  "precio": 8299,
+  "pagina": "vital-05-03",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Milkaut Yogur bebible x900gr",
+  "precio": 3299,
+  "pagina": "vital-05-04",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Milkaut Yogur cremoso x120gr",
+  "precio": 999,
+  "pagina": "vital-05-04",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Tregar Yogur con frutas x150gr",
+  "precio": 1639,
+  "pagina": "vital-05-04",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Milkaut Yogur zero x180gr",
+  "precio": 1319,
+  "pagina": "vital-05-04",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Ilolay Yogur bebible botella x950gr",
+  "precio": 3899,
+  "pagina": "vital-05-04",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "Postre Ilolay Kids x120gr",
+  "precio": 1369,
+  "pagina": "vital-05-04",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "ELOGIO Queso cremoso horma xkg",
+  "precio": 8499,
+  "pagina": "vital-05-05",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "LA PAULINA Queso rallado x40gr",
+  "precio": 1399,
+  "pagina": "vital-05-05",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "LA PAULINA Queso crema x290gr",
+  "precio": 3199,
+  "pagina": "vital-05-05",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "LA PAULINA Dulce de leche fliar x400gr",
+  "precio": 3199,
+  "pagina": "vital-05-05",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "LA PAULINA Manteca x200gr",
+  "precio": 3799,
+  "pagina": "vital-05-05",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "EXPRESS Medallón de carne con soja 2u.x55gr",
+  "precio": 1799,
+  "pagina": "vital-05-06",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "UNIÓN GANADERA Hamburguesa supergigantes 2u.x140gr",
+  "precio": 5590,
+  "pagina": "vital-05-06",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "SWIFT Hamburguesa tipo casera 2u.x120gr",
+  "precio": 5569,
+  "pagina": "vital-05-06",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "EXPRESS Medallón de carne con soja 4u.x69gr",
+  "precio": 3999,
+  "pagina": "vital-05-06",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "SWIFT Hamburguesa clásica 4u.x80gr",
+  "precio": 6399,
+  "pagina": "vital-05-06",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "SWIFT BURGER Medallón de carne 12u.x69gr",
+  "precio": 12999,
+  "pagina": "vital-05-06",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "UNIÓN GADERA Hamburguesa clasicas 12u.x83gr",
+  "precio": 20990,
+  "pagina": "vital-05-06",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "SWIFT Hamburguesa clásica 20u.x80gr",
+  "precio": 25499,
+  "pagina": "vital-05-06",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "PATY SUPER Hamburguesa 40u.x125gr",
+  "precio": 89990,
+  "pagina": "vital-05-06",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "BONMAR Medallón carnee 72u.x69gr",
+  "precio": 46999,
+  "pagina": "vital-05-06",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "SWIFT Palitos de pollo x1kg",
+  "precio": 11999,
+  "pagina": "vital-05-07",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "SIBARITA Pizza mozzarella doble x940gr",
+  "precio": 14999,
+  "pagina": "vital-05-07",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "SWIFT Medallon de pollo 4ux80g",
+  "precio": 5499,
+  "pagina": "vital-05-07",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "LUCCHETTI Milanesa de soja 4u.x72.5gr",
+  "precio": 2799,
+  "pagina": "vital-05-07",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "MC CAIN Papas corte tradicional x700gr",
+  "precio": 4499,
+  "pagina": "vital-05-07",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "MC CAIN Papas smiles x700gr",
+  "precio": 7149,
+  "pagina": "vital-05-07",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "MC CAIN Papas noisettes clasicas x600gr",
+  "precio": 5799,
+  "pagina": "vital-05-07",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "S&P Ravioles x500gr",
+  "precio": 2489,
+  "pagina": "vital-05-08",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "LA SALTEÑA Sorrentino jamon/mozzarella x300gr",
+  "precio": 3499,
+  "pagina": "vital-05-08",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "S&P Fideos frescos x500gr",
+  "precio": 1999,
+  "pagina": "vital-05-08",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "VILLA D'AGRI Capellettis x500gr",
+  "precio": 3199,
+  "pagina": "vital-05-08",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "LA SALTEÑA Ñoquis papa x450gr",
+  "precio": 2999,
+  "pagina": "vital-05-08",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "VILLA D'AGRI Tortellettis ca/po/es x500gr",
+  "precio": 3299,
+  "pagina": "vital-05-08",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "LA SALTEÑA Ravioles x900gr",
+  "precio": 7899,
+  "pagina": "vital-05-08",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "LA SANTIAGUEÑA Tapa empanada x48u",
+  "precio": 7489,
+  "pagina": "vital-05-08",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "S&P Tapa pascualina x400gr",
+  "precio": 1589,
+  "pagina": "vital-05-08",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "LACTAL Pan lacteado x460/550g",
+  "precio": 3799,
+  "pagina": "vital-05-08",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "FARGO Pan de salvado x600gr",
+  "precio": 5999,
+  "pagina": "vital-05-08",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "TIA ROSA Tortilla x275/300g",
+  "precio": 3599,
+  "pagina": "vital-05-08",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "PALADINI Mortadela x300g",
+  "precio": 3999,
+  "pagina": "vital-05-09",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "PALADINI Leber x250g",
+  "precio": 2999,
+  "pagina": "vital-05-09",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "PALADINI Panceta mini xkg",
+  "precio": 34999,
+  "pagina": "vital-05-09",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "CAGNOLI Salame tandilero pic fino x145gr",
+  "precio": 7299,
+  "pagina": "vital-05-09",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "CAGNOLI Salame bastón tandilero p/f - p/g xkg",
+  "precio": 29999,
+  "pagina": "vital-05-09",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "CAGNOLI Salamin tandilero p/f - p/g xkg",
+  "precio": 34999,
+  "pagina": "vital-05-09",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "PECETO Swift xkg.",
+  "precio": 19999,
+  "pagina": "vital-05-10",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "LENGUA Swift Cong xkg.",
+  "precio": 12499,
+  "pagina": "vital-05-10",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "S&P Pionono x180gr",
+  "precio": 1899,
+  "pagina": "vital-05-10",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "S&P Arroz largo fino 00000 x 1kg",
+  "precio": 1179,
+  "pagina": "vital-06-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "S&P Pulpa de tomate x520gr",
+  "precio": 599,
+  "pagina": "vital-06-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "S&P Salsa pizza,filetto, poma rola d/p x340g",
+  "precio": 699,
+  "pagina": "vital-06-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "S&P Lentejas bolsa x400gr",
+  "precio": 979,
+  "pagina": "vital-06-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "S&P Sal fina estuche x500gr",
+  "precio": 999,
+  "pagina": "vital-06-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "S&P Pan rallado y Rebozador x400gr",
+  "precio": 799,
+  "pagina": "vital-06-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "S&P Galletitas crackers y salvado x300gr",
+  "precio": 999,
+  "pagina": "vital-06-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "S&P Pulpa anana,frutilla, durazno x900gr",
+  "precio": 3999,
+  "pagina": "vital-06-2",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "BONUX Papel higiénico texturado hoja simple 4ux30m",
+  "precio": 1299,
+  "pagina": "vital-06-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "BONUX Rollo de cocina 3ux100p",
+  "precio": 2999,
+  "pagina": "vital-06-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "BONUX Papel higiénico max hoja simple 6ux80m",
+  "precio": 4999,
+  "pagina": "vital-06-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "BONUX Servilletas 33x33cmx140u",
+  "precio": 2199,
+  "pagina": "vital-06-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "CARMEL Pañuelos mini pocket 6x8u",
+  "precio": 899,
+  "pagina": "vital-06-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "CARMEL Alcohol fino x1lt",
+  "precio": 4299,
+  "pagina": "vital-06-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "CARMEL Jabon glicerina 3ux90gr",
+  "precio": 2499,
+  "pagina": "vital-06-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "BONUX Jabon líquido d/p x800ml",
+  "precio": 1699,
+  "pagina": "vital-06-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "BONUX Jabon en pan puro x200g",
+  "precio": 949,
+  "pagina": "vital-06-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "BONUX Limpiador vidrio d/p x450ml",
+  "precio": 1299,
+  "pagina": "vital-06-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "BONUX Bolsa residuos c/fa 45x55 20u",
+  "precio": 3499,
+  "pagina": "vital-06-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "BONUX Papel film repuesto 38cmx300mt",
+  "precio": 13999,
+  "pagina": "vital-06-3",
+  "ia": 1
+ },
+ {
+  "tienda": "Vital",
+  "texto": "BONUX Palillero x18u",
+  "precio": 9999,
+  "pagina": "vital-06-3",
+  "ia": 1
+ }
+]

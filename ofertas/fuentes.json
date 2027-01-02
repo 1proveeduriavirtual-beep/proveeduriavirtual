@@ -1,0 +1,68 @@
+[
+ {
+  "tienda": "makro",
+  "archivo": "ofertas/raw/makro/01.pdf",
+  "url": "https://makro-com-ar.b-cdn.net/wp-content/uploads/Flyer-MG-DIC-5.pdf",
+  "bytes": 2567164
+ },
+ {
+  "tienda": "makro",
+  "archivo": "ofertas/raw/makro/02.pdf",
+  "url": "https://makro-com-ar.b-cdn.net/wp-content/uploads/Flyer-BENAVIDEZ-DIC-5.pdf",
+  "bytes": 1212224
+ },
+ {
+  "tienda": "makro",
+  "archivo": "ofertas/raw/makro/03.pdf",
+  "url": "https://makro-com-ar.b-cdn.net/wp-content/uploads/Flyer-MM-DIC-5.pdf",
+  "bytes": 2240890
+ },
+ {
+  "tienda": "makro",
+  "archivo": "ofertas/raw/makro/04.pdf",
+  "url": "https://makro-com-ar.b-cdn.net/wp-content/uploads/Flyer-GT-DIC-4.pdf",
+  "bytes": 1552914
+ },
+ {
+  "tienda": "makro",
+  "archivo": "ofertas/raw/makro/05.pdf",
+  "url": "https://makro-com-ar.b-cdn.net/wp-content/uploads/Flyer-FIESTAS-DIC-5.pdf",
+  "bytes": 635328
+ },
+ {
+  "tienda": "vital",
+  "archivo": "ofertas/raw/vital/01.pdf",
+  "url": "https://www.vital.com.ar/wp-content/uploads/folletos/2026/12/120820.pdf",
+  "bytes": 2082318
+ },
+ {
+  "tienda": "vital",
+  "archivo": "ofertas/raw/vital/02.pdf",
+  "url": "https://www.vital.com.ar/wp-content/uploads/folletos/2026/12/120546.pdf",
+  "bytes": 19301070
+ },
+ {
+  "tienda": "vital",
+  "archivo": "ofertas/raw/vital/03.pdf",
+  "url": "https://www.vital.com.ar/wp-content/uploads/folletos/2026/12/120769.pdf",
+  "bytes": 4298728
+ },
+ {
+  "tienda": "vital",
+  "archivo": "ofertas/raw/vital/04.pdf",
+  "url": "https://www.vital.com.ar/wp-content/uploads/folletos/2026/12/120710.pdf",
+  "bytes": 1043389
+ },
+ {
+  "tienda": "vital",
+  "archivo": "ofertas/raw/vital/05.pdf",
+  "url": "https://www.vital.com.ar/wp-content/uploads/folletos/2026/12/120543.pdf",
+  "bytes": 6904262
+ },
+ {
+  "tienda": "vital",
+  "archivo": "ofertas/raw/vital/06.pdf",
+  "url": "https://www.vital.com.ar/wp-content/uploads/folletos/2026/12/120544.pdf",
+  "bytes": 2313595
+ }
+]
